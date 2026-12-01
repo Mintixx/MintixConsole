@@ -4,7 +4,7 @@
   "playEnabled": true,
   "playMessage": "hi",
   "blockedPlayers": [
-    { "name": "Mintixx_", "message": "Contact an admin for access." },
+    { "name": "", "message": "Contact an admin for access." },
     { "uuid": "0123456789abcdef0123456789abcdef" }
   ]
 }
