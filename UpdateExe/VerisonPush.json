@@ -1,1 +1,6 @@
-
+{
+  "version": "2.1.0",
+  "installer": "Mintis-Setup-2.1.0.exe",
+  "sha256": "PASTE_THE_64_CHARACTER_SHA256_HERE",
+  "status": "ready"
+}
