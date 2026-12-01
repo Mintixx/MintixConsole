@@ -5,6 +5,6 @@
   "playMessage": "hi",
   "blockedPlayers": [
     { "name": "", "message": "Contact an admin for access." },
-    { "uuid": "0123456789abcdef0123456789abcdef" }
+    { "uuid": "" }
   ]
 }
