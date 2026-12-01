@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Freshvanilla.eu",
+    "host": "freshvanilla.eu",
+    "tag": "Survival",
+    "color": "#3FA34D"
+  },
+  {
+    "name": "Hypixel",
+    "host": "mc.hypixel.net",
+    "tag": "Minigames",
+    "color": "#FFAA00"
+  },
+  {
+    "name": "HarborMC",
+    "host": "HarborMC.net",
+    "tag": "Minigames",
+    "color": "#FFAA00"
+  }
+]
